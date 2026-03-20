@@ -11,7 +11,7 @@
 
 - Email: House45B@yandex.ru
 - Telegram: https://t.me/House45B
-- LinkedIn: https://linkedin.com/in/your_profile
+- Rutube  https://rutube.ru/channel/24714409/
 
 ---
 
